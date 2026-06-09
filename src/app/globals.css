@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-playfair: var(--font-playfair);
+  --font-lato: var(--font-lato);
+}
+
+body {
+  background-color: #FFFDF9;
+  color: #3E1F00;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+section[id] {
+  scroll-margin-top: 5rem;
+}
